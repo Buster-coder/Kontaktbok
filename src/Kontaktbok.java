@@ -288,6 +288,7 @@ public class Kontaktbok {
         for (Contact contact : contacts)
             if (contact.getName().equalsIgnoreCase(name)) {
                 IO.println("Kontakt funnen");
+                IO.println("-----------------");
                 IO.println("Namn: " + contact.getName());
                 IO.println("Telefon: " + contact.getPhoneNumber());
                 IO.println("Mail: " + contact.getMail());
