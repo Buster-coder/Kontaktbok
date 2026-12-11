@@ -273,6 +273,13 @@ public class Kontaktbok {
     }
 
     private void searchContact() {
+
+        //kollar så att det finns kontakter//
+        if (contacts.isEmpty()) {
+            IO.println("Kontaktboken är tom");
+            return;
+        }
+
         IO.println("Skriv namn");
         String name = scanner.nextLine();
 
